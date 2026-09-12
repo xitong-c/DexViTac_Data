@@ -1,8 +1,10 @@
+
+
 # DexViTac_Code
 
 
 
-## This is the official codebase for DexViTac.The complete codebase will be released in the near future.
+## This is the official codebase for DexViTac. The complete codebase will be released in the near future.
 
 <img width="13760" height="4825" alt="figure1_01" src="https://github.com/user-attachments/assets/98112848-833a-41d6-818a-6101de0c351e" />
 
